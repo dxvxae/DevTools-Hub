@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Counter | DevTools Hub</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">
+                <i data-lucide="code-2"></i>
+            </span>
+            <h2>DevTools Hub</h2>
+        </div>
+        <a href="../index.html" class="back-link">← Back to Tools</a>
+    </header>
+
+    <main class="tool-page">
+        <div class="tool-heading">
+            <h1>Word Counter</h1>
+            <p>Count words, characters, sentences and more.</p>
+        </div>
+
+        <div class="tool-workspace word-counter-workspace">
+
+            <div class="input-section">
+                <label for="word-input">Enter Your Text</label>
+                <textarea
+                    id="word-input"
+                    placeholder="Type or paste your text here..."
+                ></textarea>
+            </div>
+
+            <div class="word-statistics">
+
+                <div class="stat-card">
+                    <span>Words</span>
+                    <h2 id="word-count">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Characters</span>
+                    <h2 id="character-count">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Characters (No Spaces)</span>
+                    <h2 id="character-no-space-count">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Sentences</span>
+                    <h2 id="sentence-count">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Paragraphs</span>
+                    <h2 id="paragraph-count">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Reading Time</span>
+                    <h2 id="reading-time">0 min</h2>
+                </div>
+
+            </div>
+
+            <div class="word-counter-actions">
+                <button id="clear-word-btn" class="clear-btn">
+                    <i data-lucide="trash-2"></i>
+                    Clear All
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/word-counter.js"></script>
+
+</body>
+</html>

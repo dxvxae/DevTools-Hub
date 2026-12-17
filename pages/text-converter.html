@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Converter | DevTools Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">
+                <i data-lucide="code-2"></i>
+            </span>
+            <h2>DevTools Hub</h2>
+        </div>
+        <a href="../index.html" class="back-link">← Back to Tools</a>
+    </header>
+
+    <main class="tool-page">
+        <div class="tool-heading">
+            <h1>Text Converter</h1>
+            <p>Transform your text into different formats instantly.</p>
+        </div>
+
+        <div class="tool-workspace text-converter-workspace">
+            <!-- Input Section -->
+            <div class="input-section">
+                <label for="text-input">Enter Your Text</label>
+                <textarea id="text-input"
+                    placeholder="Type or paste your text here..."></textarea>
+            </div>
+
+            <!-- Conversion Options -->
+            <div class="text-conversion-options">
+                <button class="conversion-btn" data-conversion="uppercase">
+                    <i data-lucide="case-upper"></i>
+                    UPPERCASE
+                </button>
+
+                <button class="conversion-btn" data-conversion="lowercase">
+                    <i data-lucide="case-lower"></i>
+                    lowercase
+                </button>
+
+                <button class="conversion-btn" data-conversion="title">
+                    <i data-lucide="type"></i>
+                    Title Case
+                </button>
+
+                <button class="conversion-btn" data-conversion="sentence">
+                    <i data-lucide="case-sensitive"></i>
+                    Sentence Case
+                </button>
+
+                <button class="conversion-btn" data-conversion="reverse">
+                    <i data-lucide="repeat"></i>
+                    Reverse Text
+                </button>
+            </div>
+
+            <!-- Output Section -->
+            <div class="output-section">
+                <label for="text-output">Converted Text</label>
+
+                <div class="output-container">
+                    <div class="output-controls">
+                        <button id="copy-text-btn" class="icon-button"
+                            title="Copy converted text" aria-label="Copy converted text">
+                            <i data-lucide="copy"></i>
+                        </button>
+
+                        <button id="clear-text-btn" class="icon-button"
+                            title="Clear all text" aria-label="Clear all text">
+                            <i data-lucide="trash-2"></i>
+                        </button>
+                    </div>
+
+                    <pre id="text-output">Your converted text will appear here...</pre>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/text-converter.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base64 Encoder/Decoder | DevTools Hub</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">
+                <i data-lucide="code-2"></i>
+            </span>
+            <h2>DevTools Hub</h2>
+        </div>
+        <a href="../index.html" class="back-link">← Back to Tools</a>
+    </header>
+
+    <main class="tool-page">
+
+        <div class="tool-heading">
+            <h1>Base64 Encoder/Decoder</h1>
+            <p>Encode and decode text using Base64.</p>
+        </div>
+
+        <div class="tool-workspace base64-workspace">
+
+            <div class="input-section">
+                <label for="base64-input">Input Text</label>
+                <textarea
+                    id="base64-input"
+                    placeholder="Enter text or Base64 data here..."
+                ></textarea>
+            </div>
+
+            <div class="base64-actions">
+                <button id="encode-btn" class="base64-btn">
+                    <i data-lucide="lock"></i>
+                    Encode
+                </button>
+
+                <button id="decode-btn" class="base64-btn">
+                    <i data-lucide="unlock"></i>
+                    Decode
+                </button>
+            </div>
+
+            <div class="output-section">
+                <label for="base64-output">Converted Output</label>
+
+                <div class="output-container">
+
+                    <div class="output-controls">
+                        <button id="copy-base64-btn" class="icon-button"
+                            title="Copy output" aria-label="Copy output">
+                            <i data-lucide="copy"></i>
+                        </button>
+
+                        <button id="clear-base64-btn" class="icon-button"
+                            title="Clear all" aria-label="Clear all">
+                            <i data-lucide="trash-2"></i>
+                        </button>
+                    </div>
+
+                    <pre id="base64-output">Your converted result will appear here...</pre>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/base64.js"></script>
+
+</body>
+</html>

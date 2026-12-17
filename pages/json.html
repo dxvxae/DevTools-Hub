@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Formatter | DevTools Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">
+                <i data-lucide="code-2"></i>
+            </span>
+            <h2>DevTools Hub</h2>
+        </div>
+        <a href="../index.html" class="back-link">← Back to Tools</a>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <section class="tool-page">
+
+            <!-- Tool Heading -->
+            <div class="tool-heading">
+                <h1>JSON Formatter</h1>
+                <p>Format, beautify, and validate your JSON data.</p>
+            </div>
+
+            <!-- Tool Workspace -->
+            <div class="tool-workspace">
+
+                <div class="input-section">
+                    <label for="json-input">Input JSON</label>
+                    <textarea id="json-input" placeholder="Paste your JSON data here..."></textarea>
+                </div>
+
+                <div class="output-section">
+                    <label>Formatted Output</label>
+
+                    <div class="output-container">
+                        <div class="output-controls">
+                            <button id="minify-btn" class="icon-button"
+                                title="Minify JSON" aria-label="Minify JSON">
+                                <i data-lucide="minimize-2"></i>
+                            </button>
+
+                            <button id="copy-btn" class="icon-button"
+                                title="Copy output" aria-label="Copy output">
+                                <i data-lucide="copy"></i>
+                            </button>
+
+                            <button id="download-btn" class="icon-button" 
+                                title="Download JSON" aria-label="Download JSON">
+                                <i data-lucide="download"></i>
+                            </button>
+                          </div>
+
+                        <pre id="json-output">Your formatted JSON will appear here...</pre>
+                    </div>
+                </div>
+
+                <div class="tool-actions">
+                    <button id="format-btn">Format JSON</button>
+                    <button id="clear-btn">Clear</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/json.js"></script>
+
+</body>
+</html>
