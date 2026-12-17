@@ -87,7 +87,7 @@ DevTools Hub is a lightweight developer utility website that combines five usefu
 ![JSON Formatter](screenshots/JsonFormatter.png)
 
 ### Password Generator
-![Password Generator](screenshots/PasswordGenerator.png)
+![Password Generator](screenshots/passwordGenerator.png)
 
 ### Text Convertor
 ![Text Convertor](screenshots/textConvertor.png)
