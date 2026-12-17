@@ -77,3 +77,20 @@ DevTools-Hub/
 ## Final Outcome
 
 DevTools Hub is a lightweight developer utility website that combines five useful tools in one place. It demonstrates the practical application of HTML, CSS, and JavaScript in building an interactive and responsive browser-based application.
+
+## Screenshots
+
+### Homepage
+![DevTools Hub Homepage](screenshots/Dashboard.png)
+
+### JSON Formatter
+![JSON Formatter](screenshots/JsonFormatter.png)
+
+### Password Generator
+![Password Generator](screenshots/PasswordGenerator.png)
+
+### Text Convertor
+![Text Convertor](screenshots/textConvertor.png)
+
+### Base64 Encoder/Decoder
+![Base64 Encoder/Decoder](screenshots/encoder-decoder.png)
