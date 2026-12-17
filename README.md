@@ -92,4 +92,4 @@ No separate application installation or account creation is required.
 
 DevTools Hub is a lightweight developer utility website that brings five useful tools together in one place. The project demonstrates how HTML, CSS, and JavaScript can be combined to build an interactive, responsive, and practical browser-based application.
 
----
+
